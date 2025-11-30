@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(bg.png) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#logo-img{
+    transition: transform 0.02s ease-out;
+    will-change: transform;
+}
+
+/* header */
+.txt1 { color: rgb(50, 70, 83);}
+.txt2 { 
+    color: red;
+}
+
+/* section */
+section .btn{
+    background-color: red;
+    color: rgb(255, 255, 255);
+    border-radius: 5%;
+    border: none;
+}
+
+section .btn:hover{
+    background-color: rgb(163, 8, 8);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+section .div input{
+    width: 600px;
+    text-align: center;
+    border: none;
+    background-color: none;
+    border-bottom: 1px solid rgb(206, 9, 9);
+    font-size: 1.3em;
+}
+
+section .container h3 { 
+    font-size: 2em;
+    color: rgb(50, 70, 83);
+}
+
+.container .div {
+    display: none;
+}

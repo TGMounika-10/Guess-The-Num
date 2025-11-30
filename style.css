@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+body {
+  background-image: url(img/bg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#logo-img {
+  transition: transform 0.02s ease-out;
+  will-change: transform;
+}
+
+/* header */
+.lighttxt {
+  color: white;
+}
+
+.txt1 {
+  font-size: 7rem;
+}
+
+/* section */
+.container .card {
+  width: 400px;
+  height: 300px;
+}
+
+.card p {
+  align-items: center;
+  font-size: 1.2em;
+}
+
+.card .h1 {
+  color: red;
+}
+
+/* MediaQuery */
+@media only screen and (max-width: 623px) {
+
+  /* #head-img-div{
+    padding: 0px;
+    margin: 0px;
+  }
+  #logo-img {
+    width: 300px;
+} */
+
+  
+
+
+}
